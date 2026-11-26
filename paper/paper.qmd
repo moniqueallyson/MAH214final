@@ -11,7 +11,6 @@ date: "August 28, 2026"
 toc: true
 format:
   html:
-    theme: "pulse"
     other-links:
       - text: EDS 214 Course Website
         href: https://eds-214-reproducibility-m26.github.io/course-materials/final-project/final-project.html
